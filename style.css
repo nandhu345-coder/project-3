@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#c2e9fb,#a1c4fd,#fbc2eb);
+    color:#222;
+    transition:0.5s;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:rgba(255,255,255,0.3);
+    backdrop-filter:blur(12px);
+    position:sticky;
+    top:0;
+}
+
+header h2{
+    color:#4b2aad;
+}
+
+nav a{
+    text-decoration:none;
+    margin:10px;
+    color:#333;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ff4f81;
+}
+
+section{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:58px;
+}
+
+.role{
+    font-size:22px;
+    margin:20px;
+    font-weight:bold;
+}
+
+.intro{
+    max-width:700px;
+    line-height:1.7;
+    font-size:18px;
+}
+
+button{
+    padding:14px 22px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    background:linear-gradient(to right,#ff758c,#ff7eb3);
+    color:white;
+    font-weight:bold;
+    margin-top:20px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#skillList{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.skill-card{
+    background:rgba(255,255,255,0.45);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    margin:10px;
+    border-radius:20px;
+    width:140px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.project-card{
+    background:rgba(255,255,255,0.45);
+    backdrop-filter:blur(10px);
+    padding:25px;
+    margin:25px auto;
+    border-radius:20px;
+    width:420px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+form{
+    width:350px;
+    display:flex;
+    flex-direction:column;
+    margin:auto;
+}
+
+input, textarea{
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(255,255,255,0.3);
+}
+
+.dark{
+    background:linear-gradient(135deg,#141e30,#243b55);
+    color:white;
+}
+
+.dark .skill-card,
+.dark .project-card{
+    background:rgba(255,255,255,0.1);
+    color:white;
+}

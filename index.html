@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nanthitha Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Nanthitha</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button id="themeBtn">🌙</button>
+</header>
+
+<section id="home" class="hero">
+    <h1>Hello, I'm Nanthitha</h1>
+
+    <p class="role">
+        Frontend Developer | Data Science Student | UI/UX Enthusiast
+    </p>
+
+    <p class="intro">
+        I am passionate about designing beautiful digital experiences,
+        building responsive websites, and solving real-world problems
+        using technology, AI and data science.
+    </p>
+
+    <button onclick="showMessage()">Hire Me</button>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate Frontend Developer, Data Science student and UI/UX enthusiast.
+        I enjoy creating responsive websites, designing user-friendly interfaces,
+        and developing intelligent systems using machine learning and AI.
+        My goal is to build impactful solutions that solve real-world problems.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <button id="skillBtn">Show / Hide Skills</button>
+
+    <div id="skillList">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">SQL</div>
+        <div class="skill-card">Machine Learning</div>
+        <div class="skill-card">Data Science</div>
+        <div class="skill-card">UI/UX</div>
+        <div class="skill-card">GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>Patrol Controlling System (Hardware Project)</h3>
+        <p>
+            Developed a hardware-based patrol controlling system to monitor
+            patrol movements efficiently and improve security verification.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>Fake News Detection using BERT</h3>
+        <p>
+            Built an AI-based fake news detection model using BERT to classify
+            news articles as real or fake with high accuracy.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>Prediction of Customer Churn using Machine Learning</h3>
+        <p>
+            Developed a machine learning model to predict customer churn
+            using customer behavior and historical business data.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Nanthitha Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
